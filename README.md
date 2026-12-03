@@ -1,4 +1,4 @@
-# Heretic Software
+# New Bit Labs
 
 Root repository with defaults for all of the repositories in the organization.
 - [Code of Conduct](./CODE_OF_CONDUCT.md)
